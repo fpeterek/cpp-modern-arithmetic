@@ -1,0 +1,8 @@
+#!/bin/sh
+
+# TODO: launch Chromium
+while true
+do
+    sleep 1000000
+done
+
